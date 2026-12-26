@@ -6,15 +6,17 @@ NVIDIA App で両方オンにしていて、ほかの動画では効くのに、
 
 Netflix、NVIDIA とは無関係の非公式スクリプトです。
 
-[![Tampermonkey にインストール](https://img.shields.io/badge/Tampermonkey-%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-00485B?style=for-the-badge&logo=tampermonkey&logoColor=white)](https://raw.githubusercontent.com/Serugu/netflix-rtx-video/main/netflix-rtx-video.user.js)
+[![Tampermonkey にインストール](https://img.shields.io/badge/Tampermonkey-%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-00485B?style=for-the-badge&logo=tampermonkey&logoColor=white)](https://www.tampermonkey.net/script_installation.php#url=https://raw.githubusercontent.com/Serugu/netflix-rtx-video/main/netflix-rtx-video.user.js)
 
 ## 入れ方
 
 1. [Tampermonkey](https://www.tampermonkey.net/) を入れる。拡張機能の詳細で「ユーザー スクリプトを許可する」もオンにする。
-2. 上の[インストールボタン](https://raw.githubusercontent.com/Serugu/netflix-rtx-video/main/netflix-rtx-video.user.js)を押し、開いた画面で「インストール」を押す。
+2. 上の[インストールボタン](https://www.tampermonkey.net/script_installation.php#url=https://raw.githubusercontent.com/Serugu/netflix-rtx-video/main/netflix-rtx-video.user.js)を押し、開いた画面で「インストール」を押す。
 3. Netflix を再読み込みする。
 
 新しい版は Tampermonkey が自動で確認して更新します。2.2 以前を入れた場合は自動更新が付いていないので、一度だけ 2 をやり直してください。
+
+Tampermonkey 以外で使う場合は、[スクリプトのファイル](https://raw.githubusercontent.com/Serugu/netflix-rtx-video/main/netflix-rtx-video.user.js)を直接開いてください。AdGuard の Windows アプリを使っていると、このリンクは AdGuard 側で開くことがあります。
 
 ## 効かせる条件
 
