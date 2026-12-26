@@ -1,12 +1,14 @@
 // ==UserScript==
 // @name         Netflix: RTX VSR / HDR を効かせる
 // @namespace    local.netflix-rtx-video
-// @version      2.2
+// @version      2.3
 // @description  AV1 と 10bit の映像を「再生できない」と答え、Netflix に 8bit の映像（H.264 など）を送らせる。CPU で復号した 10bit の映像は Chrome が RTX Video の処理に通さないため。Edge では PlayReady も断り、Widevine で再生させる。Alt+Shift+V で診断を表示。
 // @match        https://www.netflix.com/*
 // @run-at       document-start
 // @grant        none
-// @downloadURL  none
+// @homepageURL  https://github.com/Serugu/netflix-rtx-video
+// @updateURL    https://raw.githubusercontent.com/Serugu/netflix-rtx-video/main/netflix-rtx-video.user.js
+// @downloadURL  https://raw.githubusercontent.com/Serugu/netflix-rtx-video/main/netflix-rtx-video.user.js
 // ==/UserScript==
 
 (function () {
@@ -95,7 +97,7 @@
     const v = document.querySelector('video');
     panel = document.createElement('pre');
     panel.style.cssText = 'position:fixed;right:20px;top:60px;z-index:2147483647;margin:0;padding:10px;font:20px monospace;color:#fff;background:#000';
-    panel.textContent = `script v2.2 (${IS_EDGE ? 'Edge' : 'Chrome'})\nDRM ${usedKeySystem}\nvideo ${v ? `${v.videoWidth}x${v.videoHeight}` : 'なし'}\n断った回数 ${JSON.stringify(count)}`;
+    panel.textContent = `script v2.3 (${IS_EDGE ? 'Edge' : 'Chrome'})\nDRM ${usedKeySystem}\nvideo ${v ? `${v.videoWidth}x${v.videoHeight}` : 'なし'}\n断った回数 ${JSON.stringify(count)}`;
     document.body.append(panel);
   }, true);
 })();
