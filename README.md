@@ -68,3 +68,7 @@ Edge の Netflix は、ふつう PlayReady のハードウェア DRM で再生�
 ## 動作を確かめた環境
 
 2026-12-26 時点。Windows 11、GeForce RTX 5070 Ti（ドライバー 617.42）、Chrome 159、Edge 159、Tampermonkey 5.5.1。
+
+## ライセンス
+
+[MIT](LICENSE)
